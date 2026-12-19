@@ -1,0 +1,83 @@
+
+CUSTOMER COMPLAINT ANALYSIS & RESOLUTION AGENT
+FINAL PROJECT SUMMARY
+=================================================
+
+PROJECT OBJECTIVE
+Develop an AI-powered customer complaint management
+system using Python, Pandas, Gemini API and rule-based
+decision-making.
+
+DATASET OVERVIEW
+----------------
+Original complaints analyzed: 10
+Additional complaints tested: 4
+Total logged interactions: 14
+
+CATEGORY DISTRIBUTION
+---------------------
+category
+Technical Issue     2
+Transaction         1
+Banking Card        1
+Fraud               1
+Customer Service    1
+UPI                 1
+Charges             1
+Account Access      1
+ATM                 1
+
+SENTIMENT DISTRIBUTION
+----------------------
+sentiment
+Negative    9
+Positive    1
+
+PRIORITY DISTRIBUTION
+---------------------
+priority
+High        4
+Medium      4
+Critical    1
+Low         1
+
+SECURITY EVALUATION
+-------------------
+Prompt injection tests passed: 5/5
+
+AUTOMATED TESTING
+-----------------
+Automated tests passed: 11/11
+
+PROJECT CAPABILITIES
+--------------------
+1. Customer complaint preprocessing and validation.
+2. Sentiment analysis.
+3. Automatic complaint categorization.
+4. Rule-based priority assignment.
+5. Resolution recommendation generation.
+6. Gemini-powered complaint report generation.
+7. Complaint statistics and visualization.
+8. Multiple complaint analysis.
+9. CSV interaction logging.
+10. Prompt injection security evaluation.
+11. Automated testing and validation.
+
+TECHNOLOGY STACK
+----------------
+Python, Google Colab, Pandas, NumPy, Matplotlib,
+Google Gemini API and CSV.
+
+FINAL EVALUATION
+----------------
+Security test results: 5/5 passed.
+Automated test results: 11/11 passed.
+
+The project successfully demonstrates an AI-assisted
+customer complaint analysis and resolution workflow.
+
+NOTE
+----
+This is an educational prototype. Actual banking complaint
+resolution, account access, refunds and fraud investigations
+require authorized banking systems and human oversight.

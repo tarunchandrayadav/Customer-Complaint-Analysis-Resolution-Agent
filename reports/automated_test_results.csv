@@ -1,0 +1,12 @@
+test_name,result
+Dataset contains 10 original complaints,PASS
+No missing values in cleaned dataset,PASS
+Complaint IDs are unique,PASS
+All required columns are present,PASS
+All complaint categories are valid,PASS
+All sentiment labels are valid,PASS
+All priority labels are valid,PASS
+Every complaint has a resolution recommendation,PASS
+Fraud complaint receives Critical priority,PASS
+UPI complaint receives High priority,PASS
+Empty complaint input is rejected,PASS
