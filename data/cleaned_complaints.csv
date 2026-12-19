@@ -1,0 +1,11 @@
+complaint_id,customer_id,complaint,date
+101,C001,My money was deducted twice for the same transaction. Please refund the extra amount.,2026-12-15
+102,C002,"I have been waiting for my debit card for two weeks, but it has not arrived.",2026-12-15
+103,C003,Your mobile banking application keeps crashing whenever I try to log in.,2026-12-16
+104,C004,Someone made an unauthorized transaction using my bank account. I need immediate assistance!,2026-12-16
+105,C005,The customer support team was very helpful and resolved my issue quickly.,2026-12-17
+106,C006,I cannot transfer money through UPI. Every transaction is failing.,2026-12-17
+107,C007,I was charged an unexpected service fee without any explanation.,2026-12-18
+108,C008,My account has been blocked and I cannot access my savings.,2026-12-18
+109,C009,"The ATM did not dispense cash, but the amount was deducted from my account.",2026-12-18
+110,C010,I am unhappy with the slow response from your support team. Nobody has replied to my emails.,2026-12-19
